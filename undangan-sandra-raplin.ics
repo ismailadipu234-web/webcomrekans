@@ -1,0 +1,11 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sandra Napeo & Raplin Tou//Undangan Pernikahan//ID
+BEGIN:VEVENT
+DTSTART:20270103T020000Z
+DTEND:20270103T140000Z
+SUMMARY:UNDANGAN PERNIKAHAN — Sandra Napeo & Raplin Tou
+DESCRIPTION:Akad Nikah Pukul 10.00 WITA | Resepsi Pukul 19.00 WITA s.d Selesai
+LOCATION:Dusun I Potanga, Desa Potanga, Kec. Botumoito
+END:VEVENT
+END:VCALENDAR
